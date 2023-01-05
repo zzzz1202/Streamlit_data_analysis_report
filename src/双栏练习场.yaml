@@ -1,0 +1,141 @@
+$schema: Dialog
+
+对话:
+  标题: 一键分享数据分析报告
+  
+  大纲列表:
+
+    - 标题: 云桌面实操
+      等级: 1
+
+    - 标题: 1. Streamlit 及相关模块安装
+      等级: 2
+    - 标题: 2. 代码文件配置
+      等级: 2
+    - 标题: 3. 运行代码文件
+      等级: 2
+  人物列表:
+    - 姓名: 吴枫
+      地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
+  内容:   
+ 
+
+  - 云桌面上传:
+      云桌面id: dt-lMXiTwLf 
+      文件名: 代码运行文件
+      链接: https://res.pandateacher.com/9OXFWJSI1672743033587.zip
+  - 发言:
+       谁: 吴枫
+       说:
+        - 这是你将要使用的代码文件，点击【上传至云桌面】，系统会自动帮助你解压至云桌面。
+        - 一定要等待它解压完成后，再使用VSCode打开文件夹。
+  - 图片:
+      地址: https://res.pandateacher.com/T5WLUM3K1670916000817.png
+  - 发言:
+       谁: 吴枫
+       说:
+        - 接下来根据左边提示，在右边云桌面实操吧。
+  - 大纲:
+      标题: 1. Streamlit 及相关模块安装
+      等级: 2
+  - 发言:
+       谁: 吴枫
+       说:
+        - 首先，我们需要把终端打开。
+  - 图片:
+        地址: https://res.pandateacher.com/SMDU1BFV1672887881099.png
+  - 发言:
+       谁: 吴枫
+       说:
+        - |
+         在终端输入以下代码，并按回车键运行。
+         ```python
+          pip install streamlit -i https://pypi.tuna.tsinghua.edu.cn/simple
+          ```
+  - 图片:
+        地址: https://res.pandateacher.com/B8BA2W5A1672816479036.png
+  - 发言:
+       谁: 吴枫
+       说:
+        - 运行后等待一会，运行结束时出现【Successfully installed】字样即为安装成功。
+        - 除了安装 Streamlit 外，我们还需要安装案例所需的两个模块。
+        - |
+         按照前面的步骤依次对模块进行安装，只需使用以下代码替换即可。
+         ```python
+          pip install seaborn -i https://pypi.tuna.tsinghua.edu.cn/simple
+          ```
+          ```python
+          pip install matplotlib -i https://pypi.tuna.tsinghua.edu.cn/simple
+          ```
+  - 图片:
+      地址: https://res.pandateacher.com/DBZAD1GH1672903338439.png
+  - 发言:
+       谁: 吴枫
+       说:
+        - 确认以上模块库安装成功后，即可进行下一步实操。 
+  - 大纲:
+      标题: 2.代码文件配置
+      等级: 2
+  - 发言:
+       谁: 吴枫
+       说:
+        - 首先我们在桌面双击 VSCode 将它打开。(如果打开是英文界面，建议将它关闭后再打开一次，直到打开变成中文界面为止)
+        - 现在将自动解压在桌面的【代码运行文件】拖入 **VSCode** 编辑器。
+  - 图片:
+      地址: https://res.pandateacher.com/TP4C1K6J1672816471892.png
+  - 发言:
+       谁: 吴枫
+       说:
+        - 要注意选择【信任此作者】，才能保证代码顺利运行。
+  - 图片:
+      地址: https://res.pandateacher.com/HMSECJEN1672816478534.png
+  - 发言:
+       谁: 吴枫
+       说:
+        - 在 VSCode 打开文件夹后，点击【数据分析报告.py】文件，会发现如图所示。
+  - 图片:
+      地址: https://res.pandateacher.com/GD5XCX271672816478700.png
+  - 发言:
+       谁: 吴枫
+       说:
+        - 因为每个人保存文件夹的地方都不一样，所以我们还需要将【数据文件路径】配置好。
+        - 这个数据文件路径就是指【代码运行文件】中的【all_data1.csv】文件。
+        - 我们可以直接桌面的【代码运行文件】中找到它，并复制**文件路径**填充到代码中。
+  - 图片:
+      地址: https://res.pandateacher.com/V5TJJNQK1672816472042.png
+  - 发言:
+       谁: 吴枫
+       说:
+        - 复制好文件路径，我们回到**代码文件**，选中对应文字进行粘贴。
+  - 图片:
+      地址: https://res.pandateacher.com/572HTTV51672816478846.png
+  - 发言:
+       谁: 吴枫
+       说:
+        - 虽然已经修改好了，但还是要记得按组合键【Ctrl+S】进行**保存**，否则会导致运行报错。
+  - 图片:
+      地址: https://res.pandateacher.com/MHG8OYTL1672816478863.png
+
+  - 大纲:
+      标题: 3. 运行代码文件
+      等级: 2
+  - 发言:
+       谁: 吴枫
+       说:
+        - 配置好文件，我们就可以在终端运行它了。
+  - 图片:
+      地址: https://res.pandateacher.com/KNCP23RG1672816474534.png
+  - 发言:
+       谁: 吴枫
+       说:
+        - 运行后，终端会出现英文提示【Email】，我们只需填入格式正确的**邮箱**即可。(任意数字、字母带上**正确的邮箱尾缀**如@163.com，都可被识别通过)
+        - 输入完成后按【Enter】键回车，Streamlit 网页就会自动弹出来了。
+  - 图片:
+      地址: https://res.pandateacher.com/HB9F2ZNO1672816478882.png
+  - 发言:
+       谁: 吴枫
+       说:
+        - 打开后的网页如下图所示。
+  - 图片:
+      地址: https://res.pandateacher.com/PTXRPIZV1672816476957.png
+  - 撒花: 
