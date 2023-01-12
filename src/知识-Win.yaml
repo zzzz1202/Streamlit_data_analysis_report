@@ -29,7 +29,7 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
-       - 今天将用到的工具是👉 <a href="https://streamlit.io/"target="_blank><strong><font color=0000FF>Streamlit</strong></font></a> ，点击它即可查看官网介绍。
+       - 今天将用到的工具是👉<a href="https://streamlit.io/"target="_blank"<strong><font color=0000FF>Streamlit</strong></font></a>，点击它即可查看官网介绍。
        - Streamlit 一个开箱即用的工具集，它可以让一个普通的个人开发者免于学习繁杂的前端知识，就可以轻松、快速的构建一个简洁、优雅的 web app 应用，这是 streamlit 最吸引人的地方。
 
   - 大纲:
