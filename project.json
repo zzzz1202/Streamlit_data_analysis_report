@@ -1,7 +1,7 @@
 {
   "name": "一键分享数据分析报告",
   "description": "一键制作好看的数据可视化仪表板，超级简单又实用！",
-  "version": "0.0.2",
+  "version": "0.0.1",
   "main": "main",
   "input": "src",
   "output": "out",
